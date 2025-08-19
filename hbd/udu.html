@@ -1,0 +1,1991 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Uduuu💕</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #fff;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animated Stars Background */
+        .stars-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .stars, .stars2, .stars3 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        .stars {
+            background-image: 
+                radial-gradient(2px 2px at 20px 30px, #eee, transparent),
+                radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+                radial-gradient(1px 1px at 90px 40px, #fff, transparent),
+                radial-gradient(1px 1px at 130px 80px, rgba(255,255,255,0.6), transparent),
+                radial-gradient(2px 2px at 160px 30px, #ddd, transparent);
+            background-repeat: repeat;
+            background-size: 200px 100px;
+            animation: zoom 20s infinite linear;
+            opacity: 0.5;
+        }
+
+        .stars2 {
+            background-image: 
+                radial-gradient(1px 1px at 40px 60px, #fff, transparent),
+                radial-gradient(1px 1px at 80px 10px, rgba(255,255,255,0.7), transparent),
+                radial-gradient(1px 1px at 120px 50px, #eee, transparent);
+            background-repeat: repeat;
+            background-size: 300px 150px;
+            animation: zoom 30s infinite linear;
+            opacity: 0.3;
+        }
+
+        .stars3 {
+            background-image: 
+                radial-gradient(1px 1px at 10px 10px, rgba(255,255,255,0.6), transparent),
+                radial-gradient(1px 1px at 150px 50px, #fff, transparent);
+            background-repeat: repeat;
+            background-size: 400px 200px;
+            animation: zoom 40s infinite linear;
+            opacity: 0.2;
+        }
+
+        @keyframes zoom {
+            from {
+                transform: translateZ(0px);
+            }
+            to {
+                transform: translateZ(1000px);
+            }
+        }
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(102, 126, 234, 0.1);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            font-weight: 300;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            position: relative;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #fff;
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Section Styles */
+        .section {
+            min-height: 100vh;
+            padding: 8rem 0 4rem;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3rem;
+            background: linear-gradient(45deg, #ff6b9d, #f06292, #ba68c8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(255, 107, 157, 0.5);
+        }
+
+        /* Home Section */
+        .home-content {
+            text-align: center;
+            position: relative;
+            padding: 4rem 0;
+        }
+
+        .floating-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+
+        .floating-hearts i {
+            position: absolute;
+            color: rgba(255, 107, 157, 0.6);
+            font-size: 1.5rem;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-hearts i:nth-child(1) {
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-hearts i:nth-child(2) {
+            left: 20%;
+            animation-delay: 1s;
+        }
+
+        .floating-hearts i:nth-child(3) {
+            left: 80%;
+            animation-delay: 2s;
+        }
+
+        .floating-hearts i:nth-child(4) {
+            left: 90%;
+            animation-delay: 3s;
+        }
+
+        .floating-hearts i:nth-child(5) {
+            left: 50%;
+            animation-delay: 4s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10%, 90% {
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(-100px) rotate(180deg);
+            }
+        }
+
+        .main-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+
+        .title-line {
+            display: block;
+            animation: slideInUp 1s ease-out forwards;
+            opacity: 0;
+        }
+
+        .title-line:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+
+        .title-line:nth-child(2) {
+            animation-delay: 0.6s;
+        }
+
+        .title-line.glow {
+            animation-delay: 1s;
+            background: linear-gradient(45deg, #ff6b9d, #f06292, #ba68c8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: drop-shadow(0 0 10px rgba(255, 107, 157, 0.8));
+        }
+
+        @keyframes slideInUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.8;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease-out 1.5s forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 0.8;
+            }
+        }
+
+        /* Heart Animation */
+        .heart-animation {
+            margin: 3rem 0;
+        }
+
+        .heart {
+            position: relative;
+            width: 100px;
+            height: 90px;
+            margin: 0 auto;
+        }
+
+        .heart:before,
+        .heart:after {
+            content: '';
+            width: 52px;
+            height: 80px;
+            position: absolute;
+            left: 50px;
+            transform: rotate(-45deg);
+            background: linear-gradient(45deg, #ff6b9d, #f06292);
+            border-radius: 50px 50px 0 0;
+            transform-origin: 0 100%;
+            animation: heartbeat 2s infinite;
+        }
+
+        .heart:after {
+            left: 0;
+            transform: rotate(45deg);
+            transform-origin: 100% 100%;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1) rotate(-45deg);
+            }
+            50% {
+                transform: scale(1.1) rotate(-45deg);
+            }
+        }
+
+        .heart:after {
+            animation: heartbeat2 2s infinite;
+        }
+
+        @keyframes heartbeat2 {
+            0%, 100% {
+                transform: scale(1) rotate(45deg);
+            }
+            50% {
+                transform: scale(1.1) rotate(45deg);
+            }
+        }
+
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b9d, #f06292);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+            animation: fadeIn 1s ease-out 2s forwards;
+            opacity: 0;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.4);
+        }
+
+        .cta-button span {
+            margin-right: 0.5rem;
+        }
+
+        /* Timeline Styles */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 3px;
+            background: linear-gradient(45deg, #ff6b9d, #f06292, #ba68c8);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -1.5px;
+            border-radius: 3px;
+        }
+
+        .timeline-item {
+            padding: 2rem 0;
+            position: relative;
+            width: 50%;
+            animation: slideIn 1s ease-out forwards;
+            opacity: 0;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            padding-right: 3rem;
+            animation-delay: 0.2s;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: 3rem;
+            animation-delay: 0.4s;
+        }
+
+        .timeline-item:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+
+        .timeline-item:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+
+        .timeline-item:nth-child(5) {
+            animation-delay: 1s;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .timeline-icon {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #ff6b9d, #f06292);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            box-shadow: 0 0 20px rgba(255, 107, 157, 0.5);
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-icon {
+            right: -2rem;
+        }
+
+        .timeline-item:nth-child(even) .timeline-icon {
+            left: -2rem;
+        }
+
+        .timeline-content {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 20px;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .timeline-content h3 {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #ff6b9d;
+        }
+
+        /* Gallery Styles */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .gallery-item:nth-child(1) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(2) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(3) { animation-delay: 0.3s; }
+        .gallery-item:nth-child(4) { animation-delay: 0.4s; }
+        .gallery-item:nth-child(5) { animation-delay: 0.5s; }
+        .gallery-item:nth-child(6) { animation-delay: 0.6s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            color: white;
+            padding: 2rem;
+            transform: translateY(100%);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .date {
+            font-family: 'Caveat', cursive;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ff6b9d;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        /* Favorites Grid */
+        .favorites-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .favorite-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            animation: bounceIn 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .favorite-item:nth-child(1) { animation-delay: 0.1s; }
+        .favorite-item:nth-child(2) { animation-delay: 0.2s; }
+        .favorite-item:nth-child(3) { animation-delay: 0.3s; }
+        .favorite-item:nth-child(4) { animation-delay: 0.4s; }
+        .favorite-item:nth-child(5) { animation-delay: 0.5s; }
+        .favorite-item:nth-child(6) { animation-delay: 0.6s; }
+        .favorite-item:nth-child(7) { animation-delay: 0.7s; }
+
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+            70% {
+                transform: scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .favorite-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(255, 107, 157, 0.2);
+        }
+
+        .favorite-icon {
+            font-size: 3rem;
+            color: #ff6b9d;
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .favorite-item h3 {
+            font-family: 'Caveat', cursive;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #ff6b9d;
+        }
+
+        /* Love Letter Section */
+        .love-letter {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .typewriter-container {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 3rem 0;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+        }
+
+        .typewriter-text {
+            font-family: 'Caveat', cursive;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+            text-align: left;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 2rem;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.3rem;
+        }
+
+        .signature-name {
+            color: #ff6b9d;
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+
+        /* Notes Section */
+        .notes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .note {
+            background: #fff;
+            border-radius: 15px;
+            padding: 2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            transform: rotate(-2deg);
+            animation: noteFloat 6s ease-in-out infinite;
+        }
+
+        .note:nth-child(even) {
+            transform: rotate(2deg);
+        }
+
+        .note:nth-child(3) {
+            transform: rotate(-1deg);
+        }
+
+        .note:nth-child(4) {
+            transform: rotate(1.5deg);
+        }
+
+        .note:nth-child(5) {
+            transform: rotate(-1.5deg);
+        }
+
+        @keyframes noteFloat {
+            0%, 100% {
+                transform: translateY(0) rotate(-2deg);
+            }
+            50% {
+                transform: translateY(-10px) rotate(-2deg);
+            }
+        }
+
+        .note:hover {
+            transform: scale(1.05) rotate(0deg) !important;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .note.pink {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            color: #333;
+        }
+
+        .note.blue {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            color: #333;
+        }
+
+        .note.yellow {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            color: #333;
+        }
+
+        .note.green {
+            background: linear-gradient(135deg, #c3f0ca 0%, #faf0e6 100%);
+            color: #333;
+        }
+
+        .note.purple {
+            background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);
+            color: #333;
+        }
+
+        .note i {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: rgba(0, 0, 0, 0.6);
+        }
+
+        .note p {
+            font-family: 'Caveat', cursive;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .note-content {
+            display: none;
+        }
+
+        /* Note Modal */
+        .note-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .note-modal-content {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 10% auto;
+            padding: 3rem;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 600px;
+            position: relative;
+            animation: modalSlideIn 0.3s ease-out;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-note {
+            color: #fff;
+            float: right;
+            font-size: 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+        }
+
+        .close-note:hover {
+            opacity: 0.7;
+        }
+
+        /* Countdown Section */
+        .countdown-container {
+            text-align: center;
+        }
+
+        .distance-stats {
+            display: flex;
+            justify-content: center;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .stat {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            min-width: 150px;
+        }
+
+        .stat h3 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ff6b9d;
+            margin-bottom: 0.5rem;
+        }
+
+        .next-meeting h3 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #ff6b9d;
+        }
+
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .time-unit {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 1.5rem 1rem;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            min-width: 100px;
+        }
+
+        .time-unit span {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff6b9d;
+            margin-bottom: 0.5rem;
+        }
+
+        .time-unit label {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* Playlist Section */
+        .playlist-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .song-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .song-item:hover {
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.2);
+        }
+
+        .song-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .song-info i {
+            font-size: 1.5rem;
+            color: #ff6b9d;
+        }
+
+        .song-info h4 {
+            font-family: 'Caveat', cursive;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.2rem;
+        }
+
+        .song-info p {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        .play-btn {
+            background: linear-gradient(45deg, #ff6b9d, #f06292);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .play-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(255, 107, 157, 0.4);
+        }
+
+        .playlist-note {
+            text-align: center;
+            font-style: italic;
+            opacity: 0.7;
+            margin-top: 2rem;
+        }
+
+        /* Surprise Section */
+        .surprise-trigger {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: linear-gradient(45deg, #ff6b9d, #f06292);
+            border-radius: 50px;
+            padding: 1rem 1.5rem;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .surprise-trigger:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.4);
+        }
+
+        .surprise-trigger i {
+            margin-right: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .surprise-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            backdrop-filter: blur(10px);
+        }
+
+        .surprise-content {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 5% auto;
+            padding: 3rem;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 800px;
+            position: relative;
+            text-align: center;
+            animation: modalSlideIn 0.5s ease-out;
+        }
+
+        .close-surprise {
+            color: #fff;
+            float: right;
+            font-size: 2rem;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            top: 1rem;
+            right: 1.5rem;
+        }
+
+        .close-surprise:hover {
+            opacity: 0.7;
+        }
+
+        .surprise-message h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+            margin-bottom: 2rem;
+            color: #ff6b9d;
+        }
+
+        .video-placeholder {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 4rem 2rem;
+            margin: 2rem 0;
+            backdrop-filter: blur(20px);
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+        }
+
+        .video-placeholder i {
+            font-size: 4rem;
+            color: #ff6b9d;
+            margin-bottom: 1rem;
+        }
+
+        .surprise-text {
+            font-family: 'Caveat', cursive;
+            font-size: 1.4rem;
+            line-height: 1.6;
+            margin-top: 2rem;
+        }
+
+        /* Confetti Animation */
+        @keyframes confettiFall {
+            0% {
+                transform: translateY(-10px) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+            
+            .nav-link {
+                font-size: 0.9rem;
+                padding: 0.3rem 0.8rem;
+            }
+            
+            .main-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .timeline::after {
+                left: 2rem;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 4rem !important;
+                padding-right: 1rem !important;
+            }
+            
+            .timeline-icon {
+                left: 0.5rem !important;
+                right: auto !important;
+            }
+            
+            .distance-stats {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            
+            .countdown-timer {
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+            
+            .time-unit {
+                min-width: 80px;
+                padding: 1rem 0.5rem;
+            }
+            
+            .time-unit span {
+                font-size: 2rem;
+            }
+            
+            .surprise-trigger {
+                bottom: 1rem;
+                right: 1rem;
+                padding: 0.8rem 1.2rem;
+            }
+            
+            .surprise-trigger span {
+                display: none;
+            }
+            
+            .container {
+                padding: 0 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main-title {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .favorites-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .notes-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .countdown-timer {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+            }
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Hide sections initially for animation */
+        .section:not(.active) {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+
+        .section.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Animated Stars Background -->
+    <div class="stars-container">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#story" class="nav-link">Our Story</a>
+            <a href="#memories" class="nav-link">Memories</a>
+            <a href="#favorites" class="nav-link">Favorites</a>
+            <a href="#feelings" class="nav-link">My Heart</a>
+            <a href="#letters" class="nav-link">Letters</a>
+            <a href="#countdown" class="nav-link">Distance</a>
+            <a href="#playlist" class="nav-link">Music</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="container">
+            <div class="home-content">
+                <div class="floating-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1 class="main-title">
+                    <span class="title-line">From College Classmates</span>
+                    <span class="title-line">to Long Distance</span>
+                    <span class="title-line glow">Soulmates 💫</span>
+                </h1>
+                <p class="subtitle">Happy Birthday to my lil Cupcake , My Uduuuu <3</p>
+                <div class="heart-animation">
+                    <div class="heart"></div>
+                </div>
+                <button class="cta-button" onclick="scrollToSection('story')">
+                    <span>Our Journey Recap</span>
+                    <i class="fas fa-arrow-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section id="story" class="section">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Story</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Day 1 of College</h3>
+                        <p>Two strangers in a new world, little did we know we'd find our comfort person 🎓</p>
+                        <!-- Replace with your story -->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Semester 1 - Best Friends</h3>
+                        <p>Study buddies, late night talks,morning wake up calls, inside jokes ,college fun and lots of trips,and lotttsss of gaming and music sessions, the foundation of something magical 👫</p>
+                        <!-- Replace with your story -->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Semester 2 - Falling in Love</h3>
+                        <p>When friendship bloomed into something deeper, more beautiful than we imagined 💕
+                            going to us point, holding hands ,love confession, bit of cute jelousy and a lot of Love.💕
+                        </p>
+                        <!-- Replace with your story -->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>College Life Together</h3>
+                        <p>Three years of memories, Long Hugs,Crying in each others arms,sleeping on laps,being chipku to the fullest even in summers lol,our favorite PG moments, Sleeping Togeher , Sharing Food, Cooking for each other, Feeding each other ,taking care of each other,  ups and downs ,fights,anger,weak moments yet growing together through it all 🌟</p>
+                        <!-- Replace with your story -->
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Long Distance Love</h3>
+                        <p>Ik baby it's tough so damn tough , tougher than we though but see we conqured 3-4 months of it with just 3 fights (which we sort very maturely)and lots of Understanding and Love💕, TOUCHWOOD!</p>
+                        <!-- Replace with your story -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo & Video Memories Section -->
+<section id="memories" class="section">
+  <div class="container">
+    <h2 class="section-title">Our Precious Memories (it was so damn tough to choose these few pics out of our 136274374 memories)</h2>
+    <div class="gallery">
+
+      <div class="gallery-item" data-date="College Days">
+        <img src="assets/4.jpg" alt="College Memory">
+
+        <div class="gallery-overlay">
+          <span class="date">College Days</span>
+          <p>Best friends forever 📚</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-date="First Date">
+        <img src="assets/fd.jpg" alt="First Date">
+        <div class="gallery-overlay">
+          <span class="date">First Date</span>
+          <p>The beginning of forever 💕</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-date="Adventure Time">
+        <img src="assets/adv.jpg" alt="Adventure">
+        <div class="gallery-overlay">
+          <span class="date">Adventure Time</span>
+          <p>Exploring the world together 🏔️</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-date="Cozy Moments">
+        <img src="assets/cozy.jpg" alt="Cozy Time">
+        <div class="gallery-overlay">
+          <span class="date">Cozy Moments</span>
+          <p>Perfect cuddles 🥰</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-date="Food Adventures">
+        <img src="assets/food.jpg" alt="Food Trip">
+        <div class="gallery-overlay">
+          <span class="date">Food Adventures (Thupka khaega chotu?)</span>
+          <p>Taste testing everything together 🍕</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-date="Latest Memory">
+        <img src="assets/recmem.jpg" alt="Recent Memory">
+        <div class="gallery-overlay">
+          <span class="date">Latest Memory</span>
+          <p>Missing you already 💔</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-date="Dance Night">
+        <img src="assets/dance.jpg" alt="Dance Night">
+        <div class="gallery-overlay">
+          <span class="date">Dance Night</span>
+          <p>Our magical evening 💃🕺</p>
+        </div>
+      </div>
+      <div class="gallery-item" data-date="Dance Night">
+        <img src="assets/koti.jpg" alt="Dance Night">
+        <div class="gallery-overlay">
+          <span class="date">Hmari Koti</span>
+          <p>Our sukoon spot <3</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Our Favorite Things Section -->
+    <section id="favorites" class="section">
+        <div class="container">
+            <h2 class="section-title">Things We Love doing together </h2>
+            <div class="favorites-grid">
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Cuddles</h3>
+                    <p>Our favorite form of communication and our neend ki goli for life 🤗</p>
+                </div>
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Food Trips</h3>
+                    <p>huhhh I miss ordering 2 dishes and eating half of both w the love of my life 🍜
+                        I miss eating (Aunty ke momos, Student adda burger -cold coffee, Rush in hill Hunchi Potato,Egg Roll,Club Sandwich etc etc etc) with you my baby
+                    </p>
+                </div>
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Koti Trips</h3>
+                    <p>Cheers to our Comfort destination our Koti, Hoping to go on our 5325435th Koti trip soon <3 hahaha</p>
+                </div>
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Mountains & Trekking</h3>
+                    <p>Reaching new heights together (ahhh I wanna recreate George Everest and Dalai Hills w you) 🏔️</p>
+                </div>
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Video Games</h3>
+                    <p>Player 1 & Player 2 for life 🎮
+                        ty for being the Cody to my May (ifykyk)
+                    </p>
+                </div>
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-walking"></i>
+                    </div>
+                    <h3>Long Walks</h3>
+                    <p>Deep talks and holding hands our love language since forever  👫</p>
+                </div>
+                <div class="favorite-item">
+                    <div class="favorite-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3>Sleeping & Movies</h3>
+                    <p>Lazy days are the best days, just you , me , sheldon's epi and lots of food and sleep 😴</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What I Feel Right Now Section -->
+    <section id="feelings" class="section">
+        <div class="container">
+            <div class="love-letter">
+                <h2 class="section-title">What My Heart Wants to Say</h2>
+                <div class="typewriter-container">
+                    <p class="typewriter-text" id="loveMessage">
+                        
+                        My dearest love my Udu ... Distance is just a test of how far our love can travel (more than these 691 kms). Every day apart makes our reunion sweeter and trust me i just canttttt wait for that day . You are my best friend, my partner in crime, my home away from home,my lil snuggly baby and the love of my life, . Three years of memories, countless inside jokes,countless fights,countless song sessions, gameplays,cuddles,huggies,trips,late night mmmmmms,college drama and fun,halloween looks,anchoring together ,eating sleeping, doing nothing and ofc infinite love  that's what we are ,,, full of eachother , JUST YOU AND ME. I miss your laugh, your warmth, your terrible jokes that somehow always make me smile. But what I love most is that no matter how far apart we are, you still feel like home to me. Happy birthday to the person who makes my world brighter, even from miles away. I love you to the moon and back, and then some more. 💕
+                    </p>
+                </div>
+                <div class="signature">
+                    <p>Forever yours,</p>
+                    <p class="signature-name">Your Ally 💖</p>
+                    <!-- Replace with your name -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Letters & Notes Section -->
+    <section id="letters" class="section">
+        <div class="container">
+            <h2 class="section-title">Love Notes for You</h2>
+            <div class="notes-container">
+                <div class="note pink" onclick="openNote(this)">
+                    <i class="fas fa-sticky-note"></i>
+                    <p>Good Morning ☀️</p>
+                    <div class="note-content">
+                        <p>Good morning Udu! I hope your day is as bright as your smile and as wonderful as you and me. Can't wait to hear about all your updates and see your snaps today! 🌅</p>
+                        <!-- Replace with your note -->
+                    </div>
+                </div>
+                <div class="note blue" onclick="openNote(this)">
+                    <i class="fas fa-sticky-note"></i>
+                    <p>Random Thought 💭</p>
+                    <div class="note-content">
+                        <p>I was just thinking about that time we badly wanted to eat Aunty ke momos or Std adda burger but both of those were closed  so we got super sad but we ended up having the best maggie at our room with the best latent epi. Sometimes the best moments are unplanned! and with you that sometimes is everytime🍜</p>
+                        <!-- Replace with your note -->
+                    </div>
+                </div>
+                <div class="note yellow" onclick="openNote(this)">
+                    <i class="fas fa-sticky-note"></i>
+                    <p>Missing You 💔</p>
+                    <div class="note-content">
+                        <p>Some days the distance feels heavier than others, but then I remember all our beautiful memories and I know we're strong enough for this. Missing you extra today! and ik you are too but my baby trust me it's all gonna be worth it 🤗</p>
+                        <!-- Replace with your note -->
+                    </div>
+                </div>
+                <div class="note green" onclick="openNote(this)">
+                    <i class="fas fa-sticky-note"></i>
+                    <p>Future Plans 🌟</p>
+                    <div class="note-content">
+                        <p>I keep making lists of all the places we'll visit, foods we'll try, and adventures we'll have when we're together again. The future looks so bright with you in it! ✨</p>
+                        <!-- Replace with your note -->
+                    </div>
+                </div>
+                <div class="note purple" onclick="openNote(this)">
+                    <i class="fas fa-sticky-note"></i>
+                    <p>Just Because 💕</p>
+                    <div class="note-content">
+                        <p>No reason for this note except to remind you that you're absolutely amazing and I'm so lucky to call you mine. You make ordinary moments feel magical! be it boring college lectures or 0 productivity days  🎭</p>
+                        <!-- Replace with your note -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Long Distance Countdown Section -->
+    <section id="countdown" class="section">
+        <div class="container">
+            <h2 class="section-title">Until We Meet Again</h2>
+            <div class="countdown-container">
+                <div class="distance-stats">
+                    <div class="stat">
+                        <h3 id="daysApart">0</h3>
+                        <p>Days in LDR</p>
+                    </div>
+                    <div class="stat">
+                        <h3 id="totalDays">1095</h3>
+                        <p>Days Together (3 years)</p>
+                    </div>
+                </div>
+                <div class="next-meeting">
+                    <h3>Next Meeting Countdown</h3>
+                    <!-- Replace the date below with your actual meeting date -->
+                    <div class="countdown-timer" id="countdown-timer" data-date="2026-06-14">
+                        <div class="time-unit">
+                            <span id="days">00</span>
+                            <label>Days</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="hours">00</span>
+                            <label>Hours</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="minutes">00</span>
+                            <label>Minutes</label>
+                        </div>
+                        <div class="time-unit">
+                            <span id="seconds">00</span>
+                            <label>Seconds</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playlist Section -->
+    <section id="playlist" class="section">
+        <div class="playlist-container">
+
+  <div class="song-item">
+    <h4>Tu jana na piya - King</h4>
+    <iframe style="border-radius:12px" 
+      src="https://open.spotify.com/embed/track/4u0D2jZ20wQaEMHBSqsDnZ?utm_source=generator" 
+      width="100%" height="80" frameborder="0" allowfullscreen="" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy"></iframe>
+  </div>
+
+  <div class="song-item">
+    <h4>18 - One direction</h4>
+    <iframe style="border-radius:12px" 
+      src="https://open.spotify.com/embed/track/3JjnGLK8IxkNLvo8Lb3KOM?utm_source=generator" 
+      width="100%" height="80" frameborder="0" allowfullscreen="" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy"></iframe>
+  </div>
+
+  <div class="song-item">
+    <h4>Since Tum – Jani</h4>
+    <!-- <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/49SibiaazOamj2Pf2bi0dA?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe> -->
+    <iframe style="border-radius:12px" 
+      src="https://open.spotify.com/embed/album/49SibiaazOamj2Pf2bi0dA?utm_source=generator" 
+      width="100%" height="80" frameborder="0" allowfullscreen="" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy"></iframe>
+  </div>
+  <div class="song-item">
+    <h4>Mere ho Tum (from our OG BedTime playlist)</h4>
+    <!-- <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/49SibiaazOamj2Pf2bi0dA?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe> -->
+    <iframe style="border-radius:12px" 
+      src="https://open.spotify.com/embed/track/0ynGUMXI9wp9BHgOV8wSSm?utm_source=generator" 
+      width="100%" height="80" frameborder="0" allowfullscreen="" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy"></iframe>
+  </div>
+
+  <div class="song-item">
+    <h4>Ishq hai</h4>
+    <!-- <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/album/49SibiaazOamj2Pf2bi0dA?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe> -->
+    <iframe style="border-radius:12px" 
+      src="https://open.spotify.com/embed/track/3vCzLB6kS2lGcIpm1OOUsy?utm_source=generator"  
+      width="100%" height="80" frameborder="0" allowfullscreen="" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy"></iframe>
+  </div>
+  <div class="song-item">
+    <h4>and ofccc our forever favourite, OUR BLEND</h4>
+    <iframe style="border-radius:12px" 
+      src="https://open.spotify.com/embed/playlist/37i9dQZF1EJxDVusiCAoCR?utm_source=generator" 
+      width="100%" height="80" frameborder="0" allowfullscreen="" 
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+      loading="lazy"></iframe>
+  </div>
+
+    </section>
+
+    <!-- Hidden Surprise Section -->
+<div id="surprise" class="surprise-modal">
+  <div class="surprise-content">
+    <span class="close-surprise" onclick="closeSurprise()">&times;</span>
+    <div class="surprise-message">
+      <h2>Special Birthday Surprise! 🎉</h2>
+      <div class="surprise-video">
+        <!-- Embedded YouTube video -->
+        <iframe width="100%" height="315"
+          src="https://www.youtube.com/embed/um8yK-0UkqM"
+          title="Birthday Surprise Video"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="surprise-text">
+        Happy Birthday my love! I can't wait to see you soon and celebrate properly. 
+        Until then, know that you're always in my thoughts and heart. 
+        I love you more than words can express! 💕
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Surprise Trigger Button -->
+<div class="surprise-trigger" onclick="showSurprise()">
+  <i class="fas fa-gift"></i>
+  <span>Click for Surprise!</span>
+</div>
+
+<!-- Note Modal -->
+<div id="noteModal" class="note-modal">
+  <div class="note-modal-content">
+    <span class="close-note" onclick="closeNote()">&times;</span>
+    <div id="noteModalBody"></div>
+  </div>
+</div>
+
+
+    <script>
+        // Smooth scrolling and navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize animations and interactions
+            initializeAnimations();
+            initializeCountdown();
+            initializeTypewriter();
+            initializeNavigation();
+            
+            // Update LDR days counter
+            updateLDRDays();
+        });
+
+        // Navigation functionality
+        function initializeNavigation() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('.section');
+            
+            // Add click event to navigation links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    scrollToSection(targetId);
+                });
+            });
+            
+            // Update active navigation on scroll
+            window.addEventListener('scroll', function() {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (scrollY >= (sectionTop - 200)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').substring(1) === current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        }
+
+        // Smooth scroll to section
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+
+        // Initialize animations when sections come into view
+        function initializeAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        
+                        // Trigger specific animations based on section
+                        const sectionId = entry.target.id;
+                        switch(sectionId) {
+                            case 'story':
+                                animateTimeline();
+                                break;
+                            case 'memories':
+                                animateGallery();
+                                break;
+                            case 'favorites':
+                                animateFavorites();
+                                break;
+                            case 'feelings':
+                                startTypewriter();
+                                break;
+                        }
+                    }
+                });
+            }, {
+                threshold: 0.2
+            });
+            
+            document.querySelectorAll('.section').forEach(section => {
+                observer.observe(section);
+            });
+        }
+
+        // Timeline animation
+        function animateTimeline() {
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            timelineItems.forEach((item, index) => {
+                setTimeout(() => {
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateX(0)';
+                }, index * 200);
+            });
+        }
+
+        // Gallery animation
+        function animateGallery() {
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            galleryItems.forEach((item, index) => {
+                setTimeout(() => {
+                    item.style.opacity = '1';
+                    item.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        }
+
+        // Favorites animation
+        function animateFavorites() {
+            const favoriteItems = document.querySelectorAll('.favorite-item');
+            favoriteItems.forEach((item, index) => {
+                setTimeout(() => {
+                    item.style.opacity = '1';
+                    item.style.transform = 'scale(1)';
+                }, index * 150);
+            });
+        }
+
+        // Typewriter effect for love letter
+        function initializeTypewriter() {
+            // This will be triggered when the section comes into view
+        }
+
+        function startTypewriter() {
+            const text = document.getElementById('loveMessage').textContent;
+            const element = document.getElementById('loveMessage');
+            element.textContent = '';
+            
+            let index = 0;
+            const speed = 50; // Adjust typing speed here
+            
+            function typeWriter() {
+                if (index < text.length) {
+                    element.textContent += text.charAt(index);
+                    index++;
+                    setTimeout(typeWriter, speed);
+                }
+            }
+            
+            // Add a small delay before starting
+            setTimeout(typeWriter, 500);
+        }
+
+        // Countdown timer functionality
+        function initializeCountdown() {
+            const countdownElement = document.getElementById('countdown-timer');
+            if (!countdownElement) return;
+            
+            // Get the target date from data attribute
+            // Replace this date with your actual meeting date
+            const targetDate = new Date(countdownElement.getAttribute('data-date')).getTime();
+            
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const distance = targetDate - now;
+                
+                if (distance < 0) {
+                    // If the date has passed, show a message
+                    document.getElementById('days').textContent = '00';
+                    document.getElementById('hours').textContent = '00';
+                    document.getElementById('minutes').textContent = '00';
+                    document.getElementById('seconds').textContent = '00';
+                    return;
+                }
+                
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                
+                document.getElementById('days').textContent = days.toString().padStart(2, '0');
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            }
+            
+            // Update countdown immediately and then every second
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+        }
+
+        // Update LDR days counter
+        function updateLDRDays() {
+            // Replace this date with when your long distance relationship started
+            const ldrStartDate = new Date('2024-06-01'); // Replace with actual date
+            const today = new Date();
+            const timeDifference = today.getTime() - ldrStartDate.getTime();
+            const daysDifference = Math.ceil(timeDifference / (1000 * 3600 * 24));
+            
+            const daysApartElement = document.getElementById('daysApart');
+            if (daysApartElement) {
+                daysApartElement.textContent = daysDifference;
+            }
+        }
+
+        // Note functionality
+        function openNote(noteElement) {
+            const modal = document.getElementById('noteModal');
+            const modalBody = document.getElementById('noteModalBody');
+            const noteContent = noteElement.querySelector('.note-content').innerHTML;
+            const noteTitle = noteElement.querySelector('p').textContent;
+            
+            modalBody.innerHTML = `
+                <h3 style="font-family: 'Dancing Script', cursive; font-size: 2rem; color: #ff6b9d; margin-bottom: 1rem;">${noteTitle}</h3>
+                ${noteContent}
+            `;
+            
+            modal.style.display = 'block';
+            
+            // Add click outside to close
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    closeNote();
+                }
+            });
+        }
+
+        function closeNote() {
+            document.getElementById('noteModal').style.display = 'none';
+        }
+
+        // Surprise modal functionality
+        function showSurprise() {
+            document.getElementById('surprise').style.display = 'block';
+            
+            // Add some confetti or special effects here if desired
+            createConfetti();
+        }
+
+        function closeSurprise() {
+            document.getElementById('surprise').style.display = 'none';
+        }
+
+        // Simple confetti effect
+        function createConfetti() {
+            const colors = ['#ff6b9d', '#f06292', '#ba68c8', '#64b5f6', '#4fc3f7'];
+            const confettiCount = 100;
+            
+            for (let i = 0; i < confettiCount; i++) {
+                createConfettiPiece(colors[Math.floor(Math.random() * colors.length)]);
+            }
+        }
+
+        function createConfettiPiece(color) {
+            const confetti = document.createElement('div');
+            confetti.style.position = 'fixed';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.top = '-10px';
+            confetti.style.width = '10px';
+            confetti.style.height = '10px';
+            confetti.style.backgroundColor = color;
+            confetti.style.borderRadius = '50%';
+            confetti.style.pointerEvents = 'none';
+            confetti.style.zIndex = '9999';
+            confetti.style.animation = `confettiFall ${Math.random() * 3 + 2}s linear forwards`;
+            
+            document.body.appendChild(confetti);
+            
+            // Remove confetti after animation
+            setTimeout(() => {
+                confetti.remove();
+            }, 5000);
+        }
+
+        // Playlist functionality
+        function togglePlay(button) {
+            const icon = button.querySelector('i');
+            const songId = button.getAttribute('data-song');
+            
+            // Toggle play/pause icon
+            if (icon.classList.contains('fa-play')) {
+                icon.classList.remove('fa-play');
+                icon.classList.add('fa-pause');
+                
+                // Here you would typically start playing the actual song
+                // For now, we'll just simulate the playing state
+                console.log(`Playing song: ${songId}`);
+                
+                // Reset other buttons to play state
+                document.querySelectorAll('.play-btn').forEach(btn => {
+                    if (btn !== button) {
+                        btn.querySelector('i').classList.remove('fa-pause');
+                        btn.querySelector('i').classList.add('fa-play');
+                    }
+                });
+                
+            } else {
+                icon.classList.remove('fa-pause');
+                icon.classList.add('fa-play');
+                console.log(`Pausing song: ${songId}`);
+            }
+        }
+
+        // Add some interactive hover effects
+        document.addEventListener('mousemove', function(e) {
+            const heart = document.querySelector('.heart');
+            if (heart) {
+                const x = (e.clientX / window.innerWidth) * 10;
+                const y = (e.clientY / window.innerHeight) * 10;
+                heart.style.transform = `translate(${x}px, ${y}px)`;
+            }
+        });
+
+        // Add smooth transitions for better UX
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '1';
+            document.body.style.transition = 'opacity 0.5s ease-in-out';
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeSurprise();
+                closeNote();
+            }
+        });
+
+        // Touch events for mobile
+        let touchStartY = 0;
+        let touchEndY = 0;
+
+        document.addEventListener('touchstart', function(e) {
+            touchStartY = e.changedTouches[0].screenY;
+        });
+
+        document.addEventListener('touchend', function(e) {
+            touchEndY = e.changedTouches[0].screenY;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const diff = touchStartY - touchEndY;
+            
+            if (Math.abs(diff) > swipeThreshold) {
+                if (diff > 0) {
+                    // Swipe up - could navigate to next section
+                    console.log('Swiped up');
+                } else {
+                    // Swipe down - could navigate to previous section
+                    console.log('Swiped down');
+                }
+            }
+        }
+
+        // Add some Easter eggs
+        let clickCount = 0;
+        document.querySelector('.heart-animation').addEventListener('click', function() {
+            clickCount++;
+            if (clickCount === 7) {
+                showSurprise();
+                clickCount = 0;
+            }
+        });
+
+        // Console message for your boyfriend
+        console.log(`
+        💖 Happy Birthday My Love! 💖
+
+        This website was made with all my love for you.
+        Every line of code, every animation, every word 
+        was crafted thinking of our beautiful journey together.
+
+        I love you to the moon and back! 🌙✨
+
+        P.S. Check the network tab if you're inspecting this - 
+        you might find some hidden messages! 😉
+        `);
+    </script>
+</body>
+</html>
